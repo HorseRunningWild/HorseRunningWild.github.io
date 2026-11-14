@@ -646,6 +646,30 @@ html[data-theme="dark"] .home-portfolio .pub-grid {
     content: none;
 }
 
+.home-portfolio .pub-summary-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 18px;
+    margin-top: 4px;
+}
+
+.home-portfolio .pub-summary-actions .pub-expand-hint {
+    margin-top: 0;
+}
+
+.home-portfolio .pub-summary-actions .pub-project-link {
+    min-height: 32px;
+    padding: 5px 0;
+    font-weight: 600;
+}
+
+.home-portfolio .pub-project-link:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+    border-radius: 2px;
+}
+
 .home-portfolio .pub-expand-hint {
     display: inline-flex;
     align-items: center;
