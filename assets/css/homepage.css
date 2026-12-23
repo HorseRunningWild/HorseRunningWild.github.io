@@ -445,6 +445,16 @@ html[data-theme="dark"] .home-portfolio .page-wrapper {
     max-width: var(--reading-width);
 }
 
+.home-portfolio .interest-paper {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+}
+
+.home-portfolio .interest-paper:hover {
+    color: var(--accent-hover);
+}
+
 /* ----- Publications ----- */
 .home-portfolio .pub-grid {
     display: flex;
